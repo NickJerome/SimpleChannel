@@ -16,9 +16,9 @@ s3chan.exe
 # Go workspace file
 go.work
 
-# Data directories
-data/
-backup/
+# Data directories (runtime only)
+/data/
+/backup/
 
 # Documentation
 docs/
