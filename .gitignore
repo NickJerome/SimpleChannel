@@ -1,11 +1,11 @@
-# Binaries
+# Binaries (built executable at root level only)
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-s3chan
-s3chan.exe
+/s3chan
+/s3chan.exe
 
 # Test binary, built with `go test -c`
 *.test
